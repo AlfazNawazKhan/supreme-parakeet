@@ -1,11 +1,4 @@
-# Video Guide: Canva Graphic Design Full Course
-
-**Original Tutorial**: Canva Graphic Design Full Course Bangla 2026 🔥 | Graphic Design for Beginners  
-**Instructor**: Mangal Jati (Online Tathya)
-
----
-
-## 📌 Summary
+# 📌 Summary
 An in-depth graphic design course covering Canva's updated interface, typography fundamentals, layer architecture, color psychology, text effects, and Magic Studio AI image expansion features.
 
 ---
